@@ -16,6 +16,7 @@ My base is real retail operations. I built a Visual Basic system for pharmacies 
 
 | Project | What it does | Stack |
 |---|---|---|
+| [small-business-automations](https://github.com/the-heimdallr/small-business-automations) | Practical Python tools for shops and salons: reminders, stock, catalogs, costing and more | Python, CSV, WhatsApp links |
 | [radio-tecno](https://github.com/the-heimdallr/radio-tecno) | A daily tech-news podcast built automatically from RSS feeds | Python, GitHub Actions, text-to-speech |
 | [vgs-publishing-pipeline](https://github.com/the-heimdallr/vgs-publishing-pipeline) | A zero-cost publishing pipeline: Markdown in, live website out | Python, GitHub Actions, Cloudflare |
 
