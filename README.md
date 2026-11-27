@@ -30,4 +30,4 @@ Python · pandas · SQL / PostgreSQL · Excel · Power Query · Power BI · GitH
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/javierfvelazquez) · [X](https://x.com/javi31_03_x) · javier6velazquez9@gmail.com
+[LinkedIn](https://linkedin.com/in/javierfvelazquez) · [X](https://x.com/javi31_03_x) · [HackerRank](https://www.hackerrank.com/profile/javier6velazque1) · [TryHackMe](https://tryhackme.com/p/javier6velazquez9) · javier6velazquez9@gmail.com
